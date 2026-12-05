@@ -1,0 +1,19 @@
+{
+  "name": "REAL ENGLISH 現地英会話",
+  "short_name": "REAL ENGLISH",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#202022",
+  "theme_color": "#202022",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
